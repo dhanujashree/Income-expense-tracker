@@ -31,5 +31,4 @@ income-expense-tracker/
 
 
 
-## AI Usage Disclosure
-- AI assistance was used to structure responsive CSS Grid breakpoints, refine CSV escaping logic, and verify ARIA attributes for accessibility. Every function and DOM handler was reviewed and tested manually.
+
