@@ -29,6 +29,21 @@ income-expense-tracker/
 └── README.md       # Project documentation
 ```
 
+## Screenshots
+Dashboard
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a7daf529-423d-4731-8f4f-008d8131d78e" />
+Add Transaction
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d9793ee6-d758-44fe-8391-d7e0ed097e58" />
+Update Transaction
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/aeeafffe-ff52-4b03-987a-72c26b7fa16d" />
+Dark mode
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/44385da9-7c9e-42ec-b56f-171ccc114da9" />
+Transaction details export as csv
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d1695a81-5dea-4820-9be2-bcccd1269d4b" />
+
+
+
+
 
 
 
